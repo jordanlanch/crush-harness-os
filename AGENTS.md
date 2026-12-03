@@ -44,7 +44,6 @@ El código es un subproducto; el repositorio es el cerebro. Crush opera bajo el 
 ## 🛠️ Tech Stack & Source of Truth
 -> Leer `docs/architecture/DECISIONS.md` para ver el stack exacto.
 
-
 ---
 
 ## 🔗 Dónde vive ahora, y cómo se trabaja acá
