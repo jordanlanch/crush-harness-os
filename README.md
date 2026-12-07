@@ -1,5 +1,7 @@
 # Crush Harness OS (v2.0)
 
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/crush-harness-os.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only).
+
 ![Harness OS](https://img.shields.io/badge/Crush-Harness_OS_v2.0-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 
